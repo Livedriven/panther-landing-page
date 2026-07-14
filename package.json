@@ -1,7 +1,7 @@
 {
-  "name": "pantera_web_page",
+  "name": "pantera-facts",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --open",
@@ -9,6 +9,11 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Livedriven/panther-facts"
+  }
+  "license": "ISC",
   "dependencies": {
     "animejs": "^4.5.0",
     "react": "^19.2.6",

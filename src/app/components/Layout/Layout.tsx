@@ -41,16 +41,18 @@ export default function LayoutPage() {
                 <h1 className="title-page">
                     {title}
                 </h1>
-                <button className="button-menu" onClick={handleClick}>
-                    <figure>
-                        <span className="material-symbols-outlined">
-                            menu
-                        </span>
-                    </figure>
-                </button>
-                <nav className={`site-nav ${clicado ? "ativo" : ""}`} aria-label="Principal">
-                    <Link links={sections} />
-                </nav>
+                <div className="site-content-header">
+                    <button className="button-menu" onClick={handleClick}>
+                        <figure>
+                            <span className="material-symbols-outlined">
+                                menu
+                            </span>
+                        </figure>
+                    </button>
+                    <nav className={`site-nav ${clicado ? "ativo" : ""}`} aria-label="Principal">
+                        <Link links={sections} />
+                    </nav>
+                </div>
             </header>
             <Outlet />
         </div>
